@@ -1,70 +1,30 @@
-<h1 align="center">Hi 👋, I'm Adem Yehmed</h1>
-<h3 align="center">🚀 Electrical Engineering Student | Embedded Systems & IoT Enthusiast</h3>
-
----
-
-## 🔥 About Me
-- 🎓 Electrical Engineering Student at **ENIM, Tunisia**  
-- 💡 Passionate about **Embedded Systems, IoT, and Automotive Software**  
-- 🛠️ Experienced with **STM32, ESP32, Raspberry Pi** and real-time applications  
-- 🚗 Internship experience in **Automotive Communication (CAN-TP, AUTOSAR)**  
-- 🌱 Currently learning **ROS2 & Advanced Embedded Systems**  
-- 📫 Reach me at **ademyehmed2018@gmail.com**
-
----
-
-## 🛠️ Tech Stack
-
+<p align="center"><img src="assets/banniere.svg" width="100%" alt="Adem Yehmed, ingénieur systèmes embarqués. Disponible de suite."></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,vhdl" />
-  <img src="https://skillicons.dev/icons?i=stm32,raspberrypi,arduino,qt,ros" />
-  <img src="https://skillicons.dev/icons?i=matlab,altium,linux,git,github" />
+<a href="https://www.linkedin.com/in/ademyehmed"><img src="assets/bouton_linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:ademyehmed2018@gmail.com"><img src="assets/bouton_email.svg" height="44" alt="M'écrire : ademyehmed2018@gmail.com"></a>
 </p>
-
----
-
-## 📈 GitHub Stats & Activity
+<p>Ingénieur en génie électrique diplômé de l'<b>ENIM</b> (juillet 2026), basé à Sfax, en Tunisie. Je développe et je teste des logiciels embarqués et des protocoles de communication automobile.</p>
+<p><i>Electrical engineer based in Tunisia, focused on embedded software, automotive communication (CAN-TP, DoIP) and validation. Available immediately.</i></p>
+<h2>Passerelle de diagnostic DoIP / CAN-TP</h2>
+<p><img src="assets/passerelle.svg" width="100%" alt="Un message DoIP arrive à la passerelle, qui le découpe en trames CAN-TP vers le calculateur"></p>
+<p><b>Projet de fin d'études, laboratoire LIS (France), 2026</b></p>
+<ul>
+<li>Analyse des normes ISO 13400 et ISO 15765-2, modélisation MBSE.</li>
+<li>Matrice de traçabilité entre exigences, modèle et tests.</li>
+<li>Validation par simulation avec injection de fautes : perte de FlowControl, dépassement de N_Bs, routage refusé.</li>
+</ul>
+<p><b>Module CAN-TP en C++, stage chez KPIT Technologies, 2025</b></p>
+<ul>
+<li>Segmentation, réassemblage et contrôle de flux.</li>
+<li>Tests unitaires avec Google Test, simulation avec SocketCAN sous Linux.</li>
+</ul>
+<p>Le code de ces deux projets n'est pas publié ici.</p>
+<h2>Projets</h2>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" alt="stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight" alt="streak" />
+<a href="https://github.com/AdemYehmed/IoT-Biomedical-Monitoring-System"><img src="assets/projet_biomedical.svg" width="400" alt="Monitoring biomédical IoT : fréquence cardiaque, SpO2 et température. STM32, ESP32, C embarqué"></a>
+<a href="https://github.com/AdemYehmed/AutoNote-OCR"><img src="assets/projet_ocr.svg" width="400" alt="AutoNote-OCR : lecture automatique des notes sur copies scannées. Python, OpenCV"></a>
+<a href="https://github.com/AdemYehmed/local-job-agent"><img src="assets/projet_agent.svg" width="400" alt="local-job-agent : recherche d'emploi avec une IA exécutée en local. Python, FastAPI, llama.cpp"></a>
+<a href="https://github.com/AdemYehmed/young_engineers"><img src="assets/projet_club.svg" width="400" alt="young_engineers : site d'un club en trois langues, avec administration. Python, Flask"></a>
 </p>
-
----
-
-## 🚀 Featured Projects
-
-- 🩺 **Biomedical Monitoring System**  
-  IoT device measuring **Heart Rate, SpO₂, and Temperature** using STM32 & ESP32.  
-
-- ✋ **Gesture-Based LED Control**  
-  Raspberry Pi + OpenCV + MediaPipe for AI-powered gesture recognition.  
-
-- 💻 **STM32 Serial Terminal**  
-  Qt-based GUI with **secure UART communication** and real-time monitoring.  
-
-- 💡 **Smart Lighting System**  
-  ESP32-based automatic light controller with **energy efficiency focus**.  
-
----
-
-## 🌍 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ademyehmed" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:ademyehmed2018@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/yourusername" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717.svg?&style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-## ✨ Fun Animation
-
-<p align="center">
-  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00C2FF&width=435&lines=Embedded+Systems+Engineer;IoT+and+Automotive+Enthusiast;Always+Learning+%26+Building](https://drive.google.com/file/d/11a8r6S8QmZLPwuFOqqafEMvaYgm_diRz/view?usp=sharing)+🚀" alt="Typing SVG" />
-</p>
+<h2>Compétences</h2>
+<p><img src="assets/competences.svg" width="100%" alt="Langages : C, C++, C embarqué, Python, VHDL. Plateformes : STM32, ESP32, Raspberry Pi, RTOS, Linux. Protocoles : CAN, CAN-TP, DoIP, UDS, UART, SPI, I2C, MQTT. Outils : Google Test, SocketCAN, CMake, Git, Qt, Altium Designer, MATLAB"></p>
