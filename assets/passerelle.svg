@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" role="img" aria-label="Un message DoIP arrive à la passerelle, qui le découpe en trames CAN-TP vers le calculateur">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+.p{opacity:0;animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:linear}
+.doip{animation-name:doip}.ff{animation-name:ff}.fc{animation-name:fc}
+.cf1{animation-name:cf1}.cf2{animation-name:cf2}.cf3{animation-name:cf3}
+@keyframes doip{0%{opacity:1;transform:translateX(0)}20%{opacity:1;transform:translateX(190px)}21%,100%{opacity:0;transform:translateX(190px)}}
+@keyframes ff{0%,24%{opacity:0;transform:translateX(0)}25%{opacity:1;transform:translateX(0)}39%{opacity:1;transform:translateX(180px)}40%,100%{opacity:0;transform:translateX(180px)}}
+@keyframes fc{0%,42%{opacity:0;transform:translateX(0)}43%{opacity:1;transform:translateX(0)}57%{opacity:1;transform:translateX(-180px)}58%,100%{opacity:0;transform:translateX(-180px)}}
+@keyframes cf1{0%,60%{opacity:0;transform:translateX(0)}61%{opacity:1;transform:translateX(0)}75%{opacity:1;transform:translateX(180px)}76%,100%{opacity:0;transform:translateX(180px)}}
+@keyframes cf2{0%,67%{opacity:0;transform:translateX(0)}68%{opacity:1;transform:translateX(0)}82%{opacity:1;transform:translateX(180px)}83%,100%{opacity:0;transform:translateX(180px)}}
+@keyframes cf3{0%,74%{opacity:0;transform:translateX(0)}75%{opacity:1;transform:translateX(0)}89%{opacity:1;transform:translateX(180px)}90%,100%{opacity:0;transform:translateX(180px)}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}.doip{opacity:1;transform:translateX(106px)}.ff{opacity:1;transform:translateX(77px)}}
+</style>
+<rect width="860" height="230" rx="16" fill="#101B2D"/>
+<path d="M200 112H350" stroke="#5B9DFF" stroke-width="4"/>
+<path d="M510 108H660" stroke="#FFC83D" stroke-width="3"/>
+<path d="M510 116H660" stroke="#3DDC97" stroke-width="3"/>
+<g font-size="13" font-weight="700" fill="#0B1422">
+<g class="p doip"><rect x="138" y="99" width="62" height="26" rx="5" fill="#5B9DFF"/><text x="169" y="117">DoIP</text></g>
+<g class="p ff"><rect x="474" y="99" width="34" height="26" rx="5" fill="#FFC83D"/><text x="491" y="117">FF</text></g>
+<g class="p fc"><rect x="652" y="99" width="34" height="26" rx="5" fill="#3DDC97"/><text x="669" y="117">FC</text></g>
+<g class="p cf1"><rect x="474" y="99" width="34" height="26" rx="5" fill="#FFC83D"/><text x="491" y="117">CF</text></g>
+<g class="p cf2"><rect x="474" y="99" width="34" height="26" rx="5" fill="#FFC83D"/><text x="491" y="117">CF</text></g>
+<g class="p cf3"><rect x="474" y="99" width="34" height="26" rx="5" fill="#FFC83D"/><text x="491" y="117">CF</text></g>
+</g>
+<g fill="#1B2B44" stroke-width="2">
+<rect x="30" y="66" width="180" height="92" rx="12" stroke="#5B9DFF"/>
+<rect x="340" y="66" width="180" height="92" rx="12" stroke="#fff"/>
+<rect x="650" y="66" width="180" height="92" rx="12" stroke="#3DDC97"/>
+</g>
+<g font-size="19" font-weight="700" fill="#fff">
+<text x="120" y="108">Outil de</text><text x="120" y="132">diagnostic</text>
+<text x="430" y="119">Passerelle</text>
+<text x="740" y="108">Calculateur</text><text x="740" y="132">(ECU)</text>
+</g>
+<g font-size="18" font-weight="600" fill="#fff"><text x="275" y="86">DoIP</text><text x="585" y="86">CAN-TP</text></g>
+<g font-size="14" fill="#C9D5E6"><text x="275" y="150">ISO 13400</text><text x="585" y="150">ISO 15765-2</text>
+<text x="430" y="200" font-size="15">FF : première trame, FC : contrôle de flux, CF : trames suivantes</text></g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 860 290" role="img" aria-label="Adem Yehmed, ingénieur systèmes embarqués">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.r{opacity:0;animation:tour 12s infinite}
+.r2{animation-delay:4s}.r3{animation-delay:8s}
+@keyframes tour{0%{opacity:0}4%,30%{opacity:1}34%,100%{opacity:0}}
+.bus{animation:defile 14s linear infinite}
+@keyframes defile{to{transform:translateX(-430px)}}
+.led{animation:led 2s ease-in-out infinite}
+@keyframes led{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.r,.bus,.led{animation:none}.r1{opacity:1}}
+</style>
+<defs>
+<clipPath id="c"><rect width="860" height="290" rx="16"/></clipPath>
+<path id="h" d="M0 30H30V8H70V30H95V8H115V30H170V8H230V30H250V8H270V30H330V8H350V30H430"/>
+<path id="l" d="M0 40H30V62H70V40H95V62H115V40H170V62H230V40H250V62H270V40H330V62H350V40H430"/>
+</defs>
+<g clip-path="url(#c)">
+<rect width="860" height="290" fill="#101B2D"/>
+<text x="44" y="78" font-size="50" font-weight="700" fill="#fff">Adem Yehmed</text>
+<text x="44" y="116" font-size="25" fill="#C9D5E6">Ingénieur systèmes embarqués</text>
+<g font-size="22" font-weight="600" fill="#FFC83D">
+<text class="r r1" x="44" y="160">Communication automobile : CAN-TP, DoIP, UDS</text>
+<text class="r r2" x="44" y="160">C / C++ embarqué sur STM32 et ESP32</text>
+<text class="r r3" x="44" y="160">Test et validation par injection de fautes</text>
+</g>
+<rect x="592" y="42" width="226" height="42" rx="21" fill="#1B2B44"/>
+<circle class="led" cx="616" cy="63" r="6" fill="#3DDC97"/>
+<text x="632" y="69" font-size="17" fill="#fff">Disponible de suite</text>
+<rect y="196" width="860" height="94" fill="#0B1422"/>
+<g class="bus" fill="none" stroke-width="3" stroke-linejoin="round">
+<g stroke="#FFC83D"><use xlink:href="#h" x="0" y="208"/><use xlink:href="#h" x="430" y="208"/><use xlink:href="#h" x="860" y="208"/></g>
+<g stroke="#3DDC97"><use xlink:href="#l" x="0" y="208"/><use xlink:href="#l" x="430" y="208"/><use xlink:href="#l" x="860" y="208"/></g>
+</g>
+</g>
+</svg>
